@@ -1,16 +1,14 @@
-## Hi there 👋
+# Muhammad Fiaz — Laravel + React Developer
 
-<!--
-**mfiazdev/mfiazdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build business web apps with **Laravel** and **React**: admin dashboards, booking systems, customer portals and REST APIs. I also fix Laravel bugs, 500 errors, login and API issues in existing apps.
 
-Here are some ideas to get you started:
+## Services
+- Laravel bug, 500 error and API issue fixing — from $25
+- Figma design to responsive React + Laravel website — from $60
+- Laravel React admin dashboard and business web app — from $80
+- Online booking website for clinics and salons — from $80
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Hire me
+13 completed orders, 5.0 rating on Fiverr: https://www.fiverr.com/khandilkash058
+
+Message me on Fiverr with your requirements and I will confirm the right package before you order.
